@@ -1,2 +1,24 @@
 # finance-decision-map
-Zack 金融数据科学：从零到专家 — 配套代码与 notebook
+
+《Zack 金融数据科学：从零到专家》配套代码与 notebook。决策先于模型：每一讲先讲清要做的决策，再推导模型，最后用可运行的 notebook 复现片中的数字。
+
+## 第一期：为什么做这个系列
+
+- 中文：https://youtu.be/90A2mdum1so
+- English: https://youtu.be/mJxSo6AvuOs
+
+## 第一讲：WOE 与 IV
+
+证据强度怎么量化：分箱、WOE（好/坏，ln[(Gi/G)/(Bi/B)]，正数偏安全）、IV。
+
+- 中文：https://youtu.be/A4s5UiPlza4
+- English: https://youtu.be/gYcjX3a65kc
+- Notebook: `Lecture-01-WOE-IV-Demo.ipynb`
+
+## 第二讲：逻辑回归评分卡
+
+从 WOE 坐标出发：IV 筛选、逻辑回归找分界、sigmoid 变概率、评分卡把对数几率翻成分，阈值看代价。
+
+- 中文：https://youtu.be/3gaIeCkPUy4
+- English: https://youtu.be/XC65rK4zRo0
+- Notebook: `Lecture-02-Logistic-Scorecard-Demo.ipynb`（种子 20261128 生成 240 只教学乌龟，输出与片中一致：安全龟 568.8 分、危险龟 415.8 分）
