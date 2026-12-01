@@ -28,4 +28,5 @@
 箱子怎么切：等宽、等频两种尺子，卡方合并把分不开的相邻箱收回来，单调性是默认纪律不是自然律——真 U 形有证据时可以保留。
 
 - 中文：https://youtu.be/_JLZbCSsHIc
+- English: https://youtu.be/0q1hZ2HPuNM
 - Notebook: `Lecture-03-Binning-Monotonicity-Demo.ipynb`（种子 20261130 生成 240 只教学乌龟，输出与片中一致：等频 IV 0.2474，五次卡方合并后单调 5 箱 IV 0.264）
