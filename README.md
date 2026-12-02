@@ -35,4 +35,13 @@
 
 风险最后落到谁手里：从 AIG 开场，沿风险链走一遍保险行业的玩家与连接。
 
+- 中文：https://youtu.be/BicZaKz-U4I
+- English: https://youtu.be/t2OdVNFpFyE
 - 互动图谱（HTML，可点击高亮）：`Lecture-04-Insurance-Graph.html`
+
+## 特辑：悼念巴菲特
+
+缅怀特辑：他的投资引擎，一半是保险的浮存金，一半是纪律。
+
+- 中文：https://youtu.be/jrSyYCC3EGI
+- English: https://youtu.be/-W02K1iZv_M
