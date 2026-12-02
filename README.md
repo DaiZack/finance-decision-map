@@ -30,3 +30,9 @@
 - 中文：https://youtu.be/_JLZbCSsHIc
 - English: https://youtu.be/0q1hZ2HPuNM
 - Notebook: `Lecture-03-Binning-Monotonicity-Demo.ipynb`（种子 20261130 生成 240 只教学乌龟，输出与片中一致：等频 IV 0.2474，五次卡方合并后单调 5 箱 IV 0.264）
+
+## 第四讲：保险商业版图
+
+风险最后落到谁手里：从 AIG 开场，沿风险链走一遍保险行业的玩家与连接。
+
+- 互动图谱（HTML，可点击高亮）：`Lecture-04-Insurance-Graph.html`
