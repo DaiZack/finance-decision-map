@@ -51,5 +51,6 @@
 评分卡好不好：ACC 会被分布不均骗，精确率与召回率各看一个分母，混淆矩阵四格账本读错救与错放；KS 是每一刀作差取最大，AUC 是整体排序。量尺只量排序，线由决策定。
 
 - 中文：https://youtu.be/Z0ZiQdBExFI
+- English: https://youtu.be/LReaUTP8V7M
 - Notebook: `Lecture-05-KS-AUC-Notebook.ipynb`（种子 20261128 生成 240 只教学乌龟，输出与片中一致：KS 0.4241、AUC 0.7719，留出验证 KS 0.4877）
 - Prompt: `Lecture-05-Segment10-Prompt.md`（自包含，粘贴给任意 AI 即可运行）
