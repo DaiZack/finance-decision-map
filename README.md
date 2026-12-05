@@ -54,3 +54,9 @@
 - English: https://youtu.be/OdvPzPQltRs
 - Notebook: `Lecture-05-KS-AUC-Notebook.ipynb`（种子 20261128 生成 240 只教学乌龟，输出与片中一致：KS 0.4241、AUC 0.7719，留出验证 KS 0.4877）
 - Prompt: `Lecture-05-Segment10-Prompt.md`（自包含，粘贴给任意 AI 即可运行）
+## 第六讲：过拟合与验证集
+
+训练集满分为什么到了新数据一塌糊涂：背名字是评价作弊，背特征细节是复杂度失控，海边的龟说明考卷必须像将来的考生；按年龄切会切偏分布，按时间乱切会偷看未来。兼听则明，随机切分，避免偏见，因时而变。
+
+- 中文：https://youtu.be/u2hs4Xqw4BI
+- Prompt: `Lecture-06-Segment7-Prompt.md`（自包含，粘贴给任意 AI 即可运行；种子 20261128 生成 240 只教学乌龟，输出与片中一致：评分卡验证 KS 0.4877、AUC 0.7841，背细节 k=1 验证 AUC 0.5721）
