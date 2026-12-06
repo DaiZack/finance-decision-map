@@ -60,3 +60,5 @@
 
 - 中文：https://youtu.be/Tldlpqt4FlU
 - Prompt: `Lecture-06-Segment7-Prompt.md`（自包含，粘贴给任意 AI 即可运行；种子 20261128 生成 240 只教学乌龟，输出与片中一致：评分卡验证 KS 0.4877、AUC 0.7841，背细节 k=1 验证 AUC 0.5721）
+
+- 英文：https://youtu.be/oGTW_a4wyyc
