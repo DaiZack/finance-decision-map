@@ -13,7 +13,8 @@
 
 - 中文：https://youtu.be/A4s5UiPlza4
 - English: https://youtu.be/gYcjX3a65kc
-- Notebook: `Lecture-01-WOE-IV-Demo.ipynb`
+- Notebook: `Lecture-01-WOE-IV-Demo.ipynb` / `Lecture-01-WOE-IV-Demo-EN.ipynb`
+- Prompt: `Lecture-01-Prompt.md` / `Lecture-01-Prompt-EN.md`（自包含，粘贴给任意 AI 即可运行）
 
 ## 第二讲：逻辑回归评分卡
 
@@ -22,6 +23,7 @@
 - 中文：https://youtu.be/3gaIeCkPUy4
 - English: https://youtu.be/XC65rK4zRo0
 - Notebook: `Lecture-02-Logistic-Scorecard-Demo.ipynb`（种子 20261128 生成 240 只教学乌龟，输出与片中一致：安全龟 568.8 分、危险龟 415.8 分）
+- Prompt: `Lecture-02-Prompt.md` / `Lecture-02-Prompt-EN.md`（自包含，粘贴给任意 AI 即可运行）
 
 ## 第三讲：分箱与单调性
 
@@ -29,7 +31,8 @@
 
 - 中文：https://youtu.be/_JLZbCSsHIc
 - English: https://youtu.be/0q1hZ2HPuNM
-- Notebook: `Lecture-03-Binning-Monotonicity-Demo.ipynb`（种子 20261130 生成 240 只教学乌龟，输出与片中一致：等频 IV 0.2474，五次卡方合并后单调 5 箱 IV 0.264）
+- Notebook: `Lecture-03-Binning-Monotonicity-Demo.ipynb` / `Lecture-03-Binning-Monotonicity-Demo-EN.ipynb`
+- Prompt: `Lecture-03-Prompt.md` / `Lecture-03-Prompt-EN.md`（自包含，粘贴给任意 AI 即可运行）（种子 20261130 生成 240 只教学乌龟，输出与片中一致：等频 IV 0.2474，五次卡方合并后单调 5 箱 IV 0.264）
 
 ## 第四讲：保险商业版图
 
@@ -37,7 +40,7 @@
 
 - 中文：https://youtu.be/BicZaKz-U4I
 - English: https://youtu.be/t2OdVNFpFyE
-- 互动图谱（HTML，可点击高亮）：`Lecture-04-Insurance-Graph.html`
+- 互动图谱（HTML，可点击高亮）：https://daizack.github.io/finance-decision-map/Lecture-04-Insurance-Graph.html（源文件 `Lecture-04-Insurance-Graph.html`）
 
 ## 特辑：悼念巴菲特
 
@@ -52,14 +55,15 @@
 
 - 中文：https://youtu.be/Z0ZiQdBExFI
 - English: https://youtu.be/OdvPzPQltRs
-- Notebook: `Lecture-05-KS-AUC-Notebook.ipynb`（种子 20261128 生成 240 只教学乌龟，输出与片中一致：KS 0.4241、AUC 0.7719，留出验证 KS 0.4877）
-- Prompt: `Lecture-05-Segment10-Prompt.md`（自包含，粘贴给任意 AI 即可运行）
+- Notebook: `Lecture-05-KS-AUC-Notebook.ipynb` / `Lecture-05-KS-AUC-Notebook-EN.ipynb`（种子 20261128 生成 240 只教学乌龟，输出与片中一致：KS 0.4241、AUC 0.7719，留出验证 KS 0.4877）
+- Prompt: `Lecture-05-Segment10-Prompt.md` / `Lecture-05-Segment10-Prompt-EN.md`（自包含，粘贴给任意 AI 即可运行）
 ## 第六讲：过拟合与验证集
 
 训练集满分为什么到了新数据一塌糊涂：背名字是评价作弊，背特征细节是复杂度失控，海边的龟说明考卷必须像将来的考生；按年龄切会切偏分布，按时间乱切会偷看未来。兼听则明，随机切分，避免偏见，因时而变。
 
 - 中文：https://youtu.be/Tldlpqt4FlU
-- Prompt: `Lecture-06-Segment7-Prompt.md`（自包含，粘贴给任意 AI 即可运行；种子 20261128 生成 240 只教学乌龟，输出与片中一致：评分卡验证 KS 0.4877、AUC 0.7841，背细节 k=1 验证 AUC 0.5721）
+- Prompt: `Lecture-06-Segment7-Prompt.md` / `Lecture-06-Segment7-Prompt-EN.md`（自包含，粘贴给任意 AI 即可运行；种子 20261128 生成 240 只教学乌龟，输出与片中一致：评分卡验证 KS 0.4877、AUC 0.7841，背细节 k=1 验证 AUC 0.5721）
+- Notebook: `Lecture-06-Overfitting-Validation.ipynb` / `Lecture-06-Overfitting-Validation-EN.ipynb`
 
 - 英文：https://youtu.be/oGTW_a4wyyc
 
@@ -69,4 +73,17 @@
 
 - 中文：https://youtu.be/JRQk_LwT7m0
 - English: https://youtu.be/K8Vt4ZysR4k
-- Prompt: `Lecture-07-Segment-Prompt.md`（自包含，粘贴给任意 AI 即可运行；种子 20261128 生成 240 只教学乌龟，输出与片中一致：验证 AUC 0.7841、KS 0.4877）
+- Prompt: `Lecture-07-Segment-Prompt.md` / `Lecture-07-Segment-Prompt-EN.md`（自包含，粘贴给任意 AI 即可运行；种子 20261128 生成 240 只教学乌龟，输出与片中一致：验证 AUC 0.7841、KS 0.4877）
+- Notebook: `Lecture-07-Calibration-Thresholds.ipynb` / `Lecture-07-Calibration-Thresholds-EN.ipynb`
+
+## 第八讲：标签、泄漏与特征选择
+
+分数越漂亮，越该先怀疑：标签是人画的线，特征必须事前拿得到，挑特征不能偷看验证集。
+
+- 中文：https://youtu.be/z-Da1qZIno0
+
+- English: https://youtu.be/lmHpfKtbb1U
+
+- Prompt: `Lecture-08-Code-Prompt.md` / `Lecture-08-Code-Prompt-EN.md`（自包含，粘贴给任意 AI 即可运行；输出与片中一致：训练 AUC 0.7691、验证 AUC 0.7841、KS 0.4877）
+
+- Notebook: `Lecture-08-Labels-Leakage-Feature-Selection.ipynb` / `Lecture-08-Labels-Leakage-Feature-Selection-EN.ipynb`
